@@ -19,6 +19,7 @@ Dataset: [UCI Online Shoppers Purchasing Intention](https://archive.ics.uci.edu/
 | `practice_notebooks/P2_EDA_questions.ipynb` | EDA questions: filtering, scatter, distribution, monthly trend |
 | `practice_notebooks/P3_interactive.ipynb` | Interactive Plotly + Panel dashboard |
 | `GP7_Online_Shoppers_Final.pptx` / `.pdf` | Final presentation (PowerPoint and PDF) |
+| `GP7_Final_Report.pdf` / `.docx` | Final written project report |
 
 ## How to run
 
